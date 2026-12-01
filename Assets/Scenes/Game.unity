@@ -167,7 +167,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UIManager
   interactTextObj: {fileID: 1431842402}
   uniAnimator: {fileID: 2042415693}
-  lineLib: {fileID: 0}
+  lineLib: {fileID: 1379508385}
   misterDialogue: {fileID: 628545929}
   objectiveText: {fileID: 1351730423}
   objectiveAnimator: {fileID: 1351730425}
@@ -1626,6 +1626,38 @@ MonoBehaviour:
         - m_Target: {fileID: 628545930}
           m_TargetAssemblyTypeName: StoryManager, Assembly-CSharp
           m_MethodName: Stage5
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+  - name: Stage6
+    method:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 628545930}
+          m_TargetAssemblyTypeName: StoryManager, Assembly-CSharp
+          m_MethodName: Stage6
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+  - name: Stage7
+    method:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 628545930}
+          m_TargetAssemblyTypeName: StoryManager, Assembly-CSharp
+          m_MethodName: Stage7
           m_Mode: 1
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
@@ -4753,6 +4785,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LineLib
   linesObjStage2: {fileID: 2141395209}
   linesObjStage3: {fileID: 1045458957}
+  linesObjStage6: {fileID: 0}
+  linesObjStage7: {fileID: 0}
 --- !u!65 &1389892197
 BoxCollider:
   m_ObjectHideFlags: 0

@@ -26,6 +26,8 @@ public class Player : MonoBehaviour
     float rateTimer;
     public bool isHoldingObj = false;
 
+    bool consoleWorldIntroDialogue = true;
+
     public int stage = 0;
 
     Vector3 oldScale;
@@ -226,6 +228,12 @@ public class Player : MonoBehaviour
             Debug.Log("Switching.. - PLayer");
             rateTimer = 0;
             gameStateManager.Switch();
+            
+            if (consoleWorldIntroDialogue)
+            {
+                Debug.Log("Launching the wait");
+                StartCoroutine(waitTillConsoleDialog());
+            }
         }
     }
 
@@ -240,5 +248,13 @@ public class Player : MonoBehaviour
         {
             StartCoroutine(hideObjOutline(obj));
         }
+    }
+
+    IEnumerator waitTillConsoleDialog()
+    {
+        Debug.Log("Coroutine started");
+        yield return new WaitForSeconds(5);
+        Debug.Log("Wait finished");
+        uiManager.misterDialogue.StartDialogue(uiManager.lineLib.linesObjStage6.lines);
     }
 }

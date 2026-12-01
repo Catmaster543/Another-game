@@ -10,7 +10,7 @@ public class StoryManager : MonoBehaviour
     [SerializeField] private Player player;
     [SerializeField] private UIManager uiManager;
     [SerializeField] private MisterDialogue misterDialogue;
-    [SerializeField] private LineLib lineLib;
+    [SerializeField] public LineLib lineLib;
 
     [Header("Shared References")]
     public int progress { get; private set; } = -1;
@@ -115,6 +115,16 @@ public class StoryManager : MonoBehaviour
     public void Stage5()
     {
         StartCoroutine(UpdateObjective("Press F to enter the Console World."));
+    }
+
+    public void Stage6()
+    {
+        StartCoroutine(UpdateObjective("Find a way out of this place."));
+    }
+
+    public void Stage7()
+    {
+        StartCoroutine(UpdateObjective("Walk back and see what you might have missed."));
     }
     #endregion
 }
