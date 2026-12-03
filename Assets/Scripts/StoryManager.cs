@@ -109,6 +109,11 @@ public class StoryManager : MonoBehaviour
 
     public void Stage4()
     {
+        misterDialogue.StartDialogue(lineLib.linesObjStage4.lines);
+    }
+
+    public void Stage4_1()
+    {
         StartCoroutine(UpdateObjective("Pick up the strange device."));
     }
 

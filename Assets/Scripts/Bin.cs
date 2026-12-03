@@ -50,7 +50,7 @@ public class Bin : MonoBehaviour, IInteractable
     {
         if (marblesIn >= 13)
         {
-            Instantiate(consoleDevice,transform.position, Quaternion.identity);
+            Instantiate(consoleDevice, transform.position, Quaternion.identity, transform.parent);
             GameObject.FindGameObjectWithTag("MainManager").GetComponent<StoryManager>().Progress();
             Destroy(gameObject);
         }

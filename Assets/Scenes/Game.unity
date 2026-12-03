@@ -1619,6 +1619,22 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
+  - name: Stage4.1
+    method:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 628545930}
+          m_TargetAssemblyTypeName: StoryManager, Assembly-CSharp
+          m_MethodName: Stage4_1
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   - name: Stage5
     method:
       m_PersistentCalls:
@@ -4784,6 +4800,7 @@ Transform:
   m_Children:
   - {fileID: 2141395208}
   - {fileID: 1045458956}
+  - {fileID: 1623515118}
   - {fileID: 28428425}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -4801,6 +4818,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LineLib
   linesObjStage2: {fileID: 2141395209}
   linesObjStage3: {fileID: 1045458957}
+  linesObjStage4: {fileID: 1623515119}
   linesObjStage6: {fileID: 0}
   linesObjStage7: {fileID: 0}
   linesObjStage8: {fileID: 0}
@@ -5824,6 +5842,81 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.02257266, y: 0.020000007, z: 0.021331677}
   m_Center: {x: -0.00057513895, y: -0.00014909962, z: -0.0037297888}
+--- !u!1 &1623515117
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1623515118}
+  - component: {fileID: 1623515119}
+  m_Layer: 0
+  m_Name: Lines Stage4
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1623515118
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1623515117}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 6.7363, y: 1.94223, z: 8.93416}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1379508384}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1623515119
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1623515117}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55ec624d96641ec4997531c7eee1509e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LineObj
+  lines:
+  - type: 0
+    text: ..what sort of thing is this now?
+    activeSpeaker: {fileID: 0}
+    textSpeed: 0
+    choices: []
+  - type: 0
+    text: it looks... weird
+    activeSpeaker: {fileID: 0}
+    textSpeed: 0
+    choices: []
+  - type: 0
+    text: I'd say it looks like some sort of tablet-
+    activeSpeaker: {fileID: 0}
+    textSpeed: 0
+    choices: []
+  - type: 0
+    text: but no normal tablet has got an entire antenna mounted to it-
+    activeSpeaker: {fileID: 0}
+    textSpeed: 0
+    choices: []
+  - type: 0
+    text: ... on the other hand what is normal in here..
+    activeSpeaker: {fileID: 0}
+    textSpeed: 0
+    choices: []
+  - type: 0
+    text: Maybe I should try to pick it up?
+    activeSpeaker: {fileID: 0}
+    textSpeed: 0
+    choices: []
 --- !u!64 &1628786169
 MeshCollider:
   m_ObjectHideFlags: 0
