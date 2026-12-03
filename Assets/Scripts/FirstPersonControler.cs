@@ -24,6 +24,8 @@ public class FirstPersonControler : MonoBehaviour
     private float VerticalRotation;
     private float CurrentSpeed => walkSpeed * (playerInputHandler.SprintTriggered ? sprintMultiplier : 1);
 
+    public bool freeze = false;
+
     void Start()
     {
         Cursor.lockState = CursorLockMode.Locked;
@@ -35,12 +37,14 @@ public class FirstPersonControler : MonoBehaviour
     
     void Update()
     {
-        HandleMovement();
-        HandleRotation();
-        HandleInteracting();
-        HandleDropping();
-        HandleConsoleEnter();
-
+        if (!freeze)
+        {
+            HandleMovement();
+            HandleRotation();
+            HandleInteracting();
+            HandleDropping();
+            HandleConsoleEnter();
+        }
     }
 
     private Vector3 CalculateWorldDirection()
