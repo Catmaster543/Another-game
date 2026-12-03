@@ -30,7 +30,6 @@ public class BarierTriggerDia : MonoBehaviour
     {
         yield return new WaitForSeconds(6);
         misterDialogue.StartDialogue(lineLib.linesObjStage7.lines);
-        storyManager.Progress();
         leverObj.SetActive(true);
     }
 }

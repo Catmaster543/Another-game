@@ -205,6 +205,7 @@ MonoBehaviour:
   linesObjStage3: {fileID: 0}
   linesObjStage6: {fileID: 1173700805}
   linesObjStage7: {fileID: 957675990}
+  linesObjStage8: {fileID: 1602575829}
 --- !u!4 &614773682
 Transform:
   m_ObjectHideFlags: 0
@@ -220,6 +221,7 @@ Transform:
   m_Children:
   - {fileID: 1173700804}
   - {fileID: 957675989}
+  - {fileID: 1602575828}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &704722099
@@ -627,6 +629,101 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BarierTriggerDia
   lineLib: {fileID: 614773681}
   leverObj: {fileID: 9076046686829561507}
+--- !u!1 &1602575827
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1602575828}
+  - component: {fileID: 1602575829}
+  m_Layer: 0
+  m_Name: Lines Stage8
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1602575828
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1602575827}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 614773682}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1602575829
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1602575827}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55ec624d96641ec4997531c7eee1509e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LineObj
+  lines:
+  - type: 0
+    text: Well that's soo useful to me that "something happened.."
+    activeSpeaker: {fileID: 0}
+    textSpeed: 0
+    choices: []
+  - type: 0
+    text: I'd love to know WHERE EVEN AM I??
+    activeSpeaker: {fileID: 0}
+    textSpeed: 0
+    choices: []
+  - type: 0
+    text: .
+    activeSpeaker: {fileID: 0}
+    textSpeed: 0
+    choices: []
+  - type: 0
+    text: ..
+    activeSpeaker: {fileID: 0}
+    textSpeed: 0
+    choices: []
+  - type: 0
+    text: ...
+    activeSpeaker: {fileID: 0}
+    textSpeed: 0
+    choices: []
+  - type: 0
+    text: This really sucks, what do I do?
+    activeSpeaker: {fileID: 0}
+    textSpeed: 0
+    choices: []
+  - type: 0
+    text: There's nothing in here, not even light!
+    activeSpeaker: {fileID: 0}
+    textSpeed: 0
+    choices: []
+  - type: 0
+    text: wait-
+    activeSpeaker: {fileID: 0}
+    textSpeed: 0
+    choices: []
+  - type: 0
+    text: what was that weird device thing I picked up that threw me in here?
+    activeSpeaker: {fileID: 0}
+    textSpeed: 0
+    choices: []
+  - type: 0
+    text: maybe I can re-use it to get back!
+    activeSpeaker: {fileID: 0}
+    textSpeed: 0
+    choices: []
 --- !u!1 &1627865244
 GameObject:
   m_ObjectHideFlags: 0

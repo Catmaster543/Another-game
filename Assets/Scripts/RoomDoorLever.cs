@@ -31,7 +31,14 @@ public class RoomDoorLever : MonoBehaviour, IInteractable
             tipText = uiManager.tipText;
             Animator.SetTrigger("Interact");
             StartCoroutine(uiManager.DisplayTipText("Something has happened.", 3));
+            StartCoroutine(WaitForDialog());
             leverOn = true;
         }
+    }
+    
+    IEnumerator WaitForDialog()
+    {
+        yield return new WaitForSeconds(5);
+        uiManager.misterDialogue.StartDialogue(uiManager.lineLib.linesObjStage8.lines);
     }
 }

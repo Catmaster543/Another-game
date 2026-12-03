@@ -126,5 +126,11 @@ public class StoryManager : MonoBehaviour
     {
         StartCoroutine(UpdateObjective("Walk back and see what you might have missed."));
     }
+
+    public void Stage8()
+    {
+        player.consoleUnlocked = true;
+        StartCoroutine(UpdateObjective("Try to return using the console device."));
+    }
     #endregion
 }

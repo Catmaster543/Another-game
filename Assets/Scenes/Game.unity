@@ -1667,6 +1667,22 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
+  - name: Stage8
+    method:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 628545930}
+          m_TargetAssemblyTypeName: StoryManager, Assembly-CSharp
+          m_MethodName: Stage8
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   player: {fileID: 0}
   uiManager: {fileID: 15498016}
   misterDialogue: {fileID: 628545929}
@@ -4787,6 +4803,7 @@ MonoBehaviour:
   linesObjStage3: {fileID: 1045458957}
   linesObjStage6: {fileID: 0}
   linesObjStage7: {fileID: 0}
+  linesObjStage8: {fileID: 0}
 --- !u!65 &1389892197
 BoxCollider:
   m_ObjectHideFlags: 0

@@ -228,6 +228,7 @@ public class Player : MonoBehaviour
             if (consoleWorldIntroDialogue)
             {
                 Debug.Log("Launching the wait");
+                consoleUnlocked = false;
                 StartCoroutine(waitTillConsoleDialog());
             }
         }
