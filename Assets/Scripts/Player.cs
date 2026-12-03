@@ -50,10 +50,6 @@ public class Player : MonoBehaviour
     void Start()
     {
         ReBindReferences();
-        //gameStateManager = storyManager.refPlayer.gameStateManager;
-        //interactTextObj = storyManager.refPlayer.interactTextObj;
-        //misterDialogue = storyManager.refPlayer.misterDialogue;
-        //lineObjStage2 = storyManager.refPlayer.lineObjStage2;
     }
 
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)

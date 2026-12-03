@@ -12,29 +12,26 @@ public class RoomDoorLever : MonoBehaviour, IInteractable
     void Start()
     {
         Animator = gameObject.GetComponent<Animator>();
+        uiManager = GameObject.FindGameObjectWithTag("MainManager").GetComponent<UIManager>();
         tipText = uiManager.tipText;
     }
     #region Interacteable stuff
     public string prompt => "Pull lever";
     public void Interact(Player player)
     {
-        StartCoroutine(LeverInteract());
+        LeverInteract();
     }
     public int stageNeeded => 0;
     #endregion
-    IEnumerator LeverInteract()
+    void LeverInteract()
     {
-        Animator.SetTrigger("Interact");
-        tipText.text = "Debug";
-        if (leverOn == false)
+        if (!leverOn)
         {
+            uiManager = GameObject.FindGameObjectWithTag("UIManager").GetComponent<UIManager>();
+            tipText = uiManager.tipText;
+            Animator.SetTrigger("Interact");
+            StartCoroutine(uiManager.DisplayTipText("Something has happened.", 3));
             leverOn = true;
         }
-        else
-        {
-            leverOn = false;
-        }
-
-        yield return null;
     }
 }

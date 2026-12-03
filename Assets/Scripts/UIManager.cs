@@ -1,3 +1,4 @@
+using System.Collections;
 using TMPro;
 using Unity.VisualScripting;
 using UnityEngine;
@@ -46,5 +47,14 @@ public class UIManager : MonoBehaviour
     public void UpdateInteractText(string text)
     {
         interactText.text = text;
+    }
+
+    public IEnumerator DisplayTipText(string text, float initialDelay = 0f)
+    {
+        yield return new WaitForSeconds(initialDelay);
+        tipText.text = text;
+        tipText.gameObject.SetActive(true);
+        yield return new WaitForSeconds(6);
+        tipText.gameObject.SetActive(false);
     }
 }

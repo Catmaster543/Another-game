@@ -967,8 +967,8 @@ GameObject:
   - component: {fileID: 6662504917882028146}
   - component: {fileID: 1913351819025013219}
   - component: {fileID: 6662504917882028148}
-  - component: {fileID: 6662504917882028147}
   - component: {fileID: 6662504917882028149}
+  - component: {fileID: 6662504917882028150}
   m_Layer: 0
   m_Name: Cube.001
   m_TagString: Interactable
@@ -1530,20 +1530,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 712556141200817122}
   m_Mesh: {fileID: 4493585093827132993, guid: a0df77dcd236c6f409e5f90928856727, type: 3}
---- !u!114 &6662504917882028147
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 712556141200817122}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7e2c75d1b09816840bf195e151761cbc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Lever
-  uiManager: {fileID: 0}
-  leverOn: 0
 --- !u!95 &6662504917882028148
 Animator:
   serializedVersion: 7
@@ -1587,6 +1573,20 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.005, y: 0.02, z: 0.004}
   m_Center: {x: -0.00000011920929, y: 0.000000029802322, z: 0}
+--- !u!114 &6662504917882028150
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 712556141200817122}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 512f20f9a3b3cb34684fba1a55a2a140, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RoomDoorLever
+  uiManager: {fileID: 0}
+  leverOn: 0
 --- !u!23 &6745302439471032172
 MeshRenderer:
   m_ObjectHideFlags: 0
