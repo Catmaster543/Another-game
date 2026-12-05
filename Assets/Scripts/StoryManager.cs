@@ -119,6 +119,11 @@ public class StoryManager : MonoBehaviour
 
     public void Stage5()
     {
+        misterDialogue.StartDialogue(lineLib.linesObjStage5.lines);
+    }
+
+    public void Stage5_1()
+    {
         StartCoroutine(UpdateObjective("Press F to enter the Console World."));
     }
 
