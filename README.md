@@ -44,9 +44,13 @@ Somewhat explains the main premise\
 › Interactions other than picking up objects now exist\
 › Some interactions now need special conditions to be met for different outcomes
 
-### Second objective
+### Many objectives
 › You get more dialog about the situation\
-› You get another objective - this time more player imput needed
+› You get multiple unique objectives to fullfill, and unlock more dialogue, lore and now even new locations!
+
+### Second dimension
+› After you complete a few objectives you can enter the.. Console world!
+› Mostly dark, but is needed to progress
 
 ### Animated stuff
 › A lot of interactions are now animated\
