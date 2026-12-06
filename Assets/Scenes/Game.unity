@@ -2656,6 +2656,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: 3.231
       objectReference: {fileID: 0}
+    - target: {fileID: -7271449666460269675, guid: e2ecd942e39086d4aa84f96b8cd43161, type: 3}
+      propertyPath: m_TagString
+      value: Interactable
+      objectReference: {fileID: 0}
     - target: {fileID: -6763858364670572316, guid: e2ecd942e39086d4aa84f96b8cd43161, type: 3}
       propertyPath: m_TagString
       value: Interactable
@@ -2813,6 +2817,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -7271449666460269675, guid: e2ecd942e39086d4aa84f96b8cd43161, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1721627709}
+    - targetCorrespondingSourceObject: {fileID: -7271449666460269675, guid: e2ecd942e39086d4aa84f96b8cd43161, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1721627710}
+    - targetCorrespondingSourceObject: {fileID: -7271449666460269675, guid: e2ecd942e39086d4aa84f96b8cd43161, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1721627711}
     - targetCorrespondingSourceObject: {fileID: 1502877291743220047, guid: e2ecd942e39086d4aa84f96b8cd43161, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1843574928}
@@ -7972,6 +7982,41 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 7807538432633192378, guid: e2ecd942e39086d4aa84f96b8cd43161, type: 3}
+--- !u!95 &1721627710
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1721627705}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 621c7a96035111f4e9406df7ce628431, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &1721627711
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1721627705}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd6291bfad6495b4a82684c28e5b9283, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FridgeInteractible
+  canOpen: 0
 --- !u!1 &1734055515 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -2764512629625626004, guid: e2ecd942e39086d4aa84f96b8cd43161, type: 3}
