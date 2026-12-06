@@ -8,25 +8,20 @@ public class TVInteracteable : MonoBehaviour, IInteractable
     TextMeshProUGUI tipText;
     public AudioSource staticSound;
 
+    Animator animator;
+
     #region Interacteable stuff
     public string prompt => "Turn on TV";
     public int stageNeeded => 1;
     public void Interact(Player player)
     {
-        if (player.heldObj != null)
-        {
-            StartCoroutine(TurnOnTv());
-        }
-        else
-        {
-            StartCoroutine(FailTvTurnOn());
-        }
+        animator.SetTrigger("Fail");
     }
     #endregion
 
     void Start()
     {
-        tipText = uiManager.tipText;
+        animator = GetComponent<Animator>();
     }
     
     IEnumerator TurnOnTv()
