@@ -229,6 +229,7 @@ public class Player : MonoBehaviour
             {
                 Debug.Log("Launching the wait");
                 consoleUnlocked = false;
+                gameStateManager.openRoomDoor = true;
                 StartCoroutine(waitTillConsoleDialog());
             }
         }

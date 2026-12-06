@@ -9,6 +9,11 @@ public class GameStateManager : MonoBehaviour
     public UIManager uiManager;
 
     public CurrentGameState currentGameState;
+
+    #region Reference center
+    public bool openRoomDoor = false;
+    #endregion
+
     void Start()
     {
         
