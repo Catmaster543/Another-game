@@ -9,7 +9,7 @@ public class Player : MonoBehaviour
     [Header("Scene References")]
     [SerializeField] Transform holdingSpot;
     [SerializeField] public StoryManager storyManager;
-    [SerializeField] private GameStateManager gameStateManager;
+    [SerializeField] public GameStateManager gameStateManager;
     [SerializeField] public UIManager uiManager;
 
     [Header("Settings")]
@@ -223,6 +223,8 @@ public class Player : MonoBehaviour
         {
             Debug.Log("Switching.. - PLayer");
             rateTimer = 0;
+            GetComponent<FirstPersonControler>().freeze = true;
+            GetComponent<CharacterController>().enabled = false;
             gameStateManager.Switch();
             
             if (consoleWorldIntroDialogue)

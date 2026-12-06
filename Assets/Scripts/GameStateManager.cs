@@ -11,6 +11,8 @@ public class GameStateManager : MonoBehaviour
     public CurrentGameState currentGameState;
 
     #region Reference center
+    //public int gameIndex = 0;
+    public bool disableInvisBarier = false;
     public bool openRoomDoor = false;
     #endregion
 

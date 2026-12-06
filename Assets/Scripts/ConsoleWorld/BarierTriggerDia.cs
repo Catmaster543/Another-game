@@ -7,12 +7,18 @@ public class BarierTriggerDia : MonoBehaviour
     MisterDialogue misterDialogue;
     StoryManager storyManager;
     public GameObject leverObj;
+    public GameObject physicalWall;
 
     bool playing = false;
 
     void Start()
     {
         leverObj.SetActive(false);
+        if (GameObject.FindGameObjectWithTag("GameStateManager").GetComponent<GameStateManager>().disableInvisBarier)
+        {
+            Destroy(physicalWall);
+            Destroy(this.gameObject);
+        }
     }
 
     private void OnTriggerEnter(Collider other)

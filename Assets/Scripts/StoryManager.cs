@@ -151,6 +151,13 @@ public class StoryManager : MonoBehaviour
     public void Stage10()
     {
         StartCoroutine(UpdateObjective("Grab the apple and try to travel to the other world."));
+        player.gameStateManager.disableInvisBarier = true;
+        player.consoleUnlocked = true;
+    }
+
+    public void Stage11()
+    {
+        StartCoroutine(UpdateObjective("End of the game so far, congrats!"));
     }
     #endregion
 }

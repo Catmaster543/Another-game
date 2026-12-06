@@ -6,14 +6,18 @@ public class PlayerSpawnIHope : MonoBehaviour
 
     GameObject player;
     FirstPersonControler fpc;
+    CharacterController characterController;
     void Start()
     {
         player = GameObject.FindGameObjectWithTag("Player");
         fpc = player.GetComponent<FirstPersonControler>();
+        characterController = player.GetComponent<CharacterController>();
+        characterController.enabled = false;
         fpc.freeze = true;
         player.transform.position = PlayerSpawn.position;
         player.transform.rotation = PlayerSpawn.rotation;
         fpc.freeze = false;
+        characterController.enabled = true;
     }
 }
 
