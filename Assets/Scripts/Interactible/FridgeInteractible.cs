@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 public class FridgeInteractible : MonoBehaviour, IInteractable
@@ -10,6 +11,11 @@ public class FridgeInteractible : MonoBehaviour, IInteractable
         {
             animator.SetTrigger("Open");
             doorState = "Close";
+            if (!diaTriggered)
+            {
+                StartCoroutine(TriggerDialogue());
+                diaTriggered = true;
+            }
         }
         else if (doorState == "Close")
         {
@@ -20,10 +26,18 @@ public class FridgeInteractible : MonoBehaviour, IInteractable
 
     string doorState = "Open";
     Animator animator;
+    bool diaTriggered = false;
 
     void Start()
     {
         doorState = "Open";
         animator = GetComponent<Animator>();
+    }
+
+    IEnumerator TriggerDialogue()
+    {
+        yield return new WaitForSeconds(1);
+        UIManager uIManager = GameObject.FindGameObjectWithTag("UIManager").GetComponent<UIManager>();
+        uIManager.misterDialogue.StartDialogue(uIManager.lineLib.linesObjStage10.lines);
     }
 }

@@ -2,13 +2,15 @@ using UnityEngine;
 
 public class LineLib : MonoBehaviour
 {
-    public LineObj linesObjStage2;
-    public LineObj linesObjStage3;
-    public LineObj linesObjStage4;
-    public LineObj linesObjStage5;
-    public LineObj linesObjStage6;
-    public LineObj linesObjStage7;
-    public LineObj linesObjStage8;
+    public LineObj linesObjStage2; //Main world
+    public LineObj linesObjStage3; //Main world
+    public LineObj linesObjStage4; //Main world
+    public LineObj linesObjStage5; //Main world
+    public LineObj linesObjStage6; //Console world
+    public LineObj linesObjStage7; //Console world
+    public LineObj linesObjStage8; //Console world
+    public LineObj linesObjStage9; //Main world
+    public LineObj linesObjStage10; //Main world
     void Awake()
     {
         GameObject.FindGameObjectWithTag("MainManager").GetComponent<StoryManager>().lineLib = this;

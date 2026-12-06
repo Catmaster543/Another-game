@@ -142,5 +142,15 @@ public class StoryManager : MonoBehaviour
         player.consoleUnlocked = true;
         StartCoroutine(UpdateObjective("Try to return using the console device."));
     }
+
+    public void Stage9()
+    {
+        StartCoroutine(UpdateObjective("Look around for things to break."));
+    }
+
+    public void Stage10()
+    {
+        StartCoroutine(UpdateObjective("Grab the apple and try to travel to the other world."));
+    }
     #endregion
 }
